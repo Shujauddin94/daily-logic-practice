@@ -1,7 +1,7 @@
 // Write a function that converts the first letter of each word in a sentence to uppercase.
 function capitalizeWords(sentence) {// This function capitalizes the first letter of each word in a sentence
     let words = sentence.split(" "); // Split sentence into words
-    for (let i = 0; i < words.length; i++) {//
+    for (let i = 0; i < words.length; i++) {// Loop through each word
         words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1); // Capitalize first letter
     }
     return words.join(" "); // Join words back into a sentence
