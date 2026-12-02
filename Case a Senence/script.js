@@ -14,7 +14,7 @@ function capitalizeWords2(sentence) {// This function capitalizes the first lett
   return sentence // Take the input sentence
     .split(" ") // Split sentence into words
     .map(word => word.charAt(0).toUpperCase() + word.slice(1)) // Capitalize first letter using map
-    .join(" "); //
+    .join(" "); // Join words back into a sentence
 }
 // Test cases for the capitalizeWords2 function
  console.log(capitalizeWords2("hello world from javascript")); // Output: "Hello World From Javascript"
