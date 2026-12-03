@@ -15,6 +15,7 @@ function areAnagrams(str1, str2) { // Remove non-alphabetic characters
 
     return sortedStr1 === sortedStr2; // Remove non-alphabetic characters
 }
+//
 console.log(areAnagrams("Listen", "Silent")); // true
 console.log(areAnagrams("Hello", "World"));   // false
 
