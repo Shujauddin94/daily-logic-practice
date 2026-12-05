@@ -30,7 +30,7 @@ function areAnagrams2(str1, str2) { // Remove non-alphabetic characters
   // Split into letters, sort them, and join back
   const sortedStr1 = str1.split("").sort().join(""); // Remove non-alphabetic characters
   const sortedStr2 = str2.split("").sort().join(""); // Remove non-alphabetic characters
-  //
+  // If lengths are different, they can't be anagrams
   // Compare the sorted strings
   return sortedStr1 === sortedStr2; // Remove non-alphabetic characters
 }
