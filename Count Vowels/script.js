@@ -14,7 +14,7 @@ console.log(countVowels("Hello World")); // Output: 3
 
 // Easier method using for off loop.
 
-function countVowels(str) {
+function countVowels(str) { //
   const vowels = "aeiouAEIOU"; // String containing all vowels (both lowercase and uppercase)
   let count = 0; // Initialize count to 0
 
