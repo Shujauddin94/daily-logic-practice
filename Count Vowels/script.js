@@ -22,7 +22,7 @@ function countVowels(str) { // Function definition that takes a string as an arg
     if (vowels.includes(char)) { // Check if the character is a vowel
       count++; // Increment count if char is a vowel
     }
-  }//
+  }// End of for...of loop
 
   return count; // Return the total count of vowels
 }
