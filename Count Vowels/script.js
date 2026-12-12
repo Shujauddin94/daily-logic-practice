@@ -25,7 +25,7 @@ function countVowels(str) { // Function definition that takes a string as an arg
   }// End of for...of loop
 
   return count; // Return the total count of vowels
-}
+}//
 // Example usage
 console.log(countVowels("Hello World")); // Output: 3
 console.log(countVowels("Hello")); // Output: 2
