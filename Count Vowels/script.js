@@ -10,7 +10,7 @@ function countVowels(str) { //  Function definition that takes a string as an ar
     return count; // Return the total count of vowels
 }// Example usage
 console.log(countVowels("Hello World")); // Output: 3
-
+//
 
 // Easier method using for off loop.
 
