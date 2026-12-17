@@ -7,7 +7,7 @@ function countWords(sentence) {// Function definition that takes a sentence as a
 console.log(countWords("Hello, how are you today?")); // Output: 6
 
 // Another way to count words using regex
-function countWordsRegex(sentence) {//
+function countWordsRegex(sentence) {// Function definition that takes a sentence as an argument
     const words = sentence.match(/\b\w+\b/g); // Match words using regex, which considers word boundaries
     return words ? words.length : 0; // Return 0 if no words are found
 }// Example usage
