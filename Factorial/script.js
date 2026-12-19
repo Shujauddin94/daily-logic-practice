@@ -1,6 +1,6 @@
 // Write a function to calculate the factorial of a given number
 function factorial(n) { // Step 1: Check if the number is negative
-    if (n === 0) { //
+    if (n === 0) { // Step 2: Base case for recursion
         return 1; // Base case: factorial of 0 is 1
     }
     return n * factorial(n - 1); // Recursive call to calculate factorial of n-1
