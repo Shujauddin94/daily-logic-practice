@@ -10,7 +10,7 @@ console.log(factorial(5)); // Output: 120
 console.log(factorial(0)); // Output: 1 
 // --------------------------------
 // This is the easier way to do it using a loop which i understood more easily
-function factorialloop(n) {//
+function factorialloop(n) { // Step 1: Check if the number is negative    
     // Step 1: Check if the number is negative
     // Factorial is not defined for negative numbers
     if (n < 0) {
