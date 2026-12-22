@@ -29,7 +29,7 @@ function factorialloop(n) { // Step 1: Check if the number is negative
     }
 
     // Step 5: Return the final result
-    return result; 
+    return result; //
 }
 // Example usage
 console.log(factorialloop(5));
