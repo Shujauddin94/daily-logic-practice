@@ -13,7 +13,7 @@ console.log(factorial(0)); // Output: 1
 function factorialloop(n) { // Step 1: Check if the number is negative    
     // Step 1: Check if the number is negative
     // Factorial is not defined for negative numbers
-    if (n < 0) {//
+    if (n < 0) {// Check if n is negative
         return "Factorial is not defined for negative numbers";
     }
 
