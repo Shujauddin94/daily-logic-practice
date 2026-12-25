@@ -32,6 +32,6 @@ function factorialloop(n) { // Step 1: Check if the number is negative
     return result; // This will be the factorial of n after the loop has completed.
 }
 // Example usage
-console.log(factorialloop(5)); //
+console.log(factorialloop(5)); // Output: 120
 console.log(factorialloop(8)); // Output: 40320
 console.log(factorialloop(-3)); // Output: "Factorial is not defined for negative numbers"
