@@ -19,7 +19,7 @@ function factorialloop(n) { // Step 1: Check if the number is negative
 
     // Step 2: Start with a result value of 1
     // This is because multiplying by 1 does not change the result
-    let result = 1;
+    let result = 1;//
 
     // Step 3: Loop from 1 up to n
     for (let i = 1; i <= n; i++) { // This loop will run from 1 to n, and in each iteration, it will multiply the current result by the loop variable i
