@@ -15,7 +15,7 @@ function factorialloop(n) { // Step 1: Check if the number is negative
     // Factorial is not defined for negative numbers
     if (n < 0) {// Check if n is negative
         return "Factorial is not defined for negative numbers"; // Return a message indicating that factorial is not defined for negative numbers
-    }
+    }//
 
     // Step 2: Start with a result value of 1
     // This is because multiplying by 1 does not change the result
