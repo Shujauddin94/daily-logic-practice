@@ -5,7 +5,7 @@ function factorial(n) { // Step 1: Check if the number is negative
     }// Step 3: Recursive case
     return n * factorial(n - 1); // Recursive call to calculate factorial of n-1
 }// Example usage
-
+//
 console.log(factorial(5)); // Output: 120   
 console.log(factorial(0)); // Output: 1 
 // --------------------------------
