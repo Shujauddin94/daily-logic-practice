@@ -30,7 +30,7 @@ function factorialloop(n) { // Step 1: Check if the number is negative
 
     // Step 5: Return the final result
     return result; // This will be the factorial of n after the loop has completed.
-}//
+}// Example usage
 // Example usage
 console.log(factorialloop(5)); // Output: 120
 console.log(factorialloop(8)); // Output: 40320
