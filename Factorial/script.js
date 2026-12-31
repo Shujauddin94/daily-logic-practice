@@ -26,7 +26,7 @@ function factorialloop(n) { // Step 1: Check if the number is negative
         // Step 4: Multiply result by the current number
         // It will keep happening until we reach n best and easiest way to understand
         result = result * i; // This is the same as result *= i; which is a shorthand for multiplying result by i and storing it back in result
-    }//
+    }// Step 5: Return the final result
 
     // Step 5: Return the final result
     return result; // This will be the factorial of n after the loop has completed.
